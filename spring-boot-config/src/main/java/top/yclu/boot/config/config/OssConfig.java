@@ -1,11 +1,14 @@
 package top.yclu.boot.config.config;
 
+import jakarta.annotation.PostConstruct;
 import lombok.Data;
 import org.springframework.boot.context.properties.ConfigurationProperties;
 import org.springframework.context.annotation.Configuration;
+import org.springframework.context.annotation.PropertySource;
 
 @Data
 @ConfigurationProperties(prefix = "aliyun-oss")
+@PropertySource("classpath:aliyun-oss.properties")
 @Configuration
 public class OssConfig {
     private String endpoint;
@@ -13,4 +16,5 @@ public class OssConfig {
     private String accessKey;
     private String secretKey;
     private String dir;
+
 }

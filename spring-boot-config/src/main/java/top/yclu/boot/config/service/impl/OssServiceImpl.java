@@ -18,10 +18,8 @@ import java.util.UUID;
 @Service
 @Slf4j
 public class OssServiceImpl implements OssService {
-
     @Resource
     private OssConfig ossConfig;
-
     @Override
     public String upload(MultipartFile file) {
         if (file != null) {
