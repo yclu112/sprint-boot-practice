@@ -1,0 +1,24 @@
+server:
+  port: 8888
+
+spring:
+  data:
+    redis:
+      host: 127.0.0.1
+      port: 6379
+      database: 0
+      password:
+      lettuce:
+        pool:
+          min-idle: 10
+          max-idle: 20
+          max-active: 50
+yclu:
+  sms:
+    ccp:
+      serverIp: app.cloopen.com
+      port: 8883
+      accountSId: 2c94811c9860a9c4019917bea4d91e0a
+      accountToken: 87e4a8a5514b42628bca19488c562742
+      appId: 2c94811c9860a9c4019917bea63e1e11
+      templateId: 1
