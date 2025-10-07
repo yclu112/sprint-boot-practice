@@ -20,6 +20,9 @@
         <module>spring-boot-mp</module>
         <module>spring-boot-exception</module>
         <module>spring-boot-redis</module>
+        <module>spring-boot-filter-interceptor</module>
+        <module>spring-boot-schedule</module>
+        <module>spring-boot-schedule</module>
     </modules>
     <properties>
         <maven.compiler.source>17</maven.compiler.source>
@@ -29,6 +32,7 @@
         <mysql.version>8.3.0</mysql.version>
         <datafaker.version>2.2.2</datafaker.version>
         <fastjson.version>2.0.47</fastjson.version>
+        <jjwt.version>0.11.5</jjwt.version>
     </properties>
 
     <dependencies>
@@ -72,6 +76,22 @@
                 <groupId>com.alibaba.fastjson2</groupId>
                 <artifactId>fastjson2</artifactId>
                 <version>${fastjson.version}</version>
+            </dependency>
+            <!-- JWT 工具库（JJWT） -->
+            <dependency>
+                <groupId>io.jsonwebtoken</groupId>
+                <artifactId>jjwt-api</artifactId>
+                <version>${jjwt.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>io.jsonwebtoken</groupId>
+                <artifactId>jjwt-impl</artifactId>
+                <version>${jjwt.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>io.jsonwebtoken</groupId>
+                <artifactId>jjwt-jackson</artifactId>
+                <version>${jjwt.version}</version>
             </dependency>
         </dependencies>
     </dependencyManagement>
