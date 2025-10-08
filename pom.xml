@@ -23,6 +23,7 @@
         <module>spring-boot-filter-interceptor</module>
         <module>spring-boot-schedule</module>
         <module>spring-boot-schedule</module>
+        <module>spring-boot-schedule</module>
     </modules>
     <properties>
         <maven.compiler.source>17</maven.compiler.source>
