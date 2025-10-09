@@ -1,7 +1,10 @@
+
+
 package top.yclu.boot.filter_interceptor.config;
 
 import lombok.AllArgsConstructor;
 import org.springframework.context.annotation.Configuration;
+import org.springframework.web.servlet.config.annotation.CorsRegistry;
 import org.springframework.web.servlet.config.annotation.InterceptorRegistry;
 import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
 import top.yclu.boot.filter_interceptor.interceptor.BusinessLogInterceptor;
@@ -39,20 +42,20 @@ public class WebMvcConfig implements WebMvcConfigurer {
                 .excludePathPatterns("/user/login", "/user/register")
                 // 晚于 TimeStatInterceptor 执行
                 .order(3);
-//        registry.addInterceptor(paramValidateInterceptor)
-//                .addPathPatterns("/api/*")
-//                // 优先于权限拦截器
-//                .order(0);
+        registry.addInterceptor(paramValidateInterceptor)
+                .addPathPatterns("/api/*")
+                // 优先于权限拦截器
+                .order(0);
     }
-//    @Override
-//    public void addCorsMappings(CorsRegistry registry) {
-//        // 拦截所有路径
-//        registry.addMapping("/**")
-//                // 允许的前端域名和端口
-//                .allowedOrigins("http://localhost:5173")
-//                .allowedMethods("GET", "POST", "PUT", "DELETE")
-//                .allowedHeaders("*")
-//                .allowCredentials(true)
-//                .maxAge(3600);
-//    }
+    @Override
+    public void addCorsMappings(CorsRegistry registry) {
+        // 拦截所有路径
+        registry.addMapping("/**")
+                // 允许的前端域名和端口
+                .allowedOrigins("http://localhost:5173")
+                .allowedMethods("GET", "POST", "PUT", "DELETE")
+                .allowedHeaders("*")
+                .allowCredentials(true)
+                .maxAge(3600);
+    }
 }

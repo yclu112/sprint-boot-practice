@@ -40,5 +40,4 @@ public class TimeStatInterceptor implements HandlerInterceptor {
         // 打印日志（handler包含控制器方法信息）
         log.info("接口耗时 - 方法: {}, 耗时: {}ms", handler.getClass().getSimpleName(), cost);
     }
-
 }

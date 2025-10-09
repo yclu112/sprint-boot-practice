@@ -1,12 +1,12 @@
-package top.yclu.week1.service.impl;
+package top.yclu.boot.week1.service.impl;
 
 import com.cloopen.rest.sdk.BodyType;
 import com.cloopen.rest.sdk.CCPRestSmsSDK;
 import jakarta.annotation.Resource;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
-import top.yclu.week1.config.CloopenConfig;
-import top.yclu.week1.service.SmsService;
+import top.yclu.boot.week1.config.CloopenConfig;
+import top.yclu.boot.week1.service.SmsService;
 
 import java.util.HashMap;
 import java.util.Set;

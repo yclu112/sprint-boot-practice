@@ -1,4 +1,4 @@
-package top.yclu.week1.config;
+package top.yclu.boot.week1.config;
 
 import lombok.Data;
 import org.springframework.boot.context.properties.ConfigurationProperties;

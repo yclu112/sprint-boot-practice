@@ -15,15 +15,14 @@
     <name>spring-boot-practice</name>
     <description>Spring Boot Practice</description>
     <modules>
-        <module>spring-boot-week1</module>
+        <module>spring-boot-quickstart</module>
         <module>spring-boot-config</module>
         <module>spring-boot-mp</module>
         <module>spring-boot-exception</module>
         <module>spring-boot-redis</module>
         <module>spring-boot-filter-interceptor</module>
         <module>spring-boot-schedule</module>
-        <module>spring-boot-schedule</module>
-        <module>spring-boot-schedule</module>
+        <module>spring-boot-websocket</module>
     </modules>
     <properties>
         <maven.compiler.source>17</maven.compiler.source>

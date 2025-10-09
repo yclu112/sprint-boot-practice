@@ -1,4 +1,4 @@
-package top.yclu.week1;
+package top.yclu.boot.week1;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

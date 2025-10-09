@@ -44,13 +44,13 @@ public class FilterConfig {
         registration.setOrder(3);
         return registration;
     }
-    @Bean
-    public FilterRegistrationBean<CorsFilter> corsFilterRegistration() {
-        FilterRegistrationBean<CorsFilter> registration = new FilterRegistrationBean<>();
-        registration.setFilter(corsFilter);
-        registration.setUrlPatterns(List.of("/*"));
-        // 最高优先级，确保跨域处理最先执行
-        registration.setOrder(0);
-        return registration;
-    }
+//    @Bean
+//    public FilterRegistrationBean<CorsFilter> corsFilterRegistration() {
+//        FilterRegistrationBean<CorsFilter> registration = new FilterRegistrationBean<>();
+//        registration.setFilter(corsFilter);
+//        registration.setUrlPatterns(List.of("/*"));
+//        // 最高优先级，确保跨域处理最先执行
+//        registration.setOrder(0);
+//        return registration;
+//    }
 }

@@ -6,6 +6,7 @@ import top.yclu.boot.filter_interceptor.dto.LoginRequest;
 import top.yclu.boot.filter_interceptor.entity.User;
 
 import java.util.HashSet;
+import java.util.Objects;
 import java.util.Set;
 
 @Service
@@ -30,7 +31,8 @@ public class UserService {
         log.info("用户登录验证：{},{}", loginRequest.getUsername(), loginRequest.getPassword());
         // 使用 Java 8 的Stream API ,在集合 MOCK_USERS 中查找匹配的用户
         // 通过过滤条件用户名和密码都相等来搜索，找到第一个匹配项就返回该用户对象，如果没找到则返回 null，这是典型的用户登录验证逻辑。
-        return MOCK_USERS.stream().filter(u -> u.getUsername().equals(loginRequest.getUsername()) && u.getPassword().equals(loginRequest.getPassword())).findFirst().orElse(null);
+//        return MOCK_USERS.stream().filter(u -> u.getUsername().equals(loginRequest.getUsername()) && u.getPassword().equals(loginRequest.getPassword())).findFirst().orElse(null);
+        return MOCK_USERS.stream().filter(u -> Objects.equals(u.getUsername(), loginRequest.getUsername()) && Objects.equals(u.getPassword(), loginRequest.getPassword())).findFirst().orElse(null);
     }
 
     /**

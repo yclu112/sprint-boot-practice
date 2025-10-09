@@ -21,7 +21,7 @@ public class QuartzConfig {
     @Bean
     public Trigger exportTaskTrigger() {
         // 每周日 18:30:00
-        CronScheduleBuilder scheduleBuilder = CronScheduleBuilder.cronSchedule("0 29 12 ? * *");
+        CronScheduleBuilder scheduleBuilder = CronScheduleBuilder.cronSchedule("0 29 13 ? * *");
         // 返回任务触发器
         return TriggerBuilder.newTrigger().forJob(exportTaskDetail()).withIdentity("ExportJob").withSchedule(scheduleBuilder).build();
     }

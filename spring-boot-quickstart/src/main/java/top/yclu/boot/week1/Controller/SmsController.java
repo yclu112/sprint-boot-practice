@@ -1,9 +1,9 @@
-package top.yclu.week1.Controller;
+package top.yclu.boot.week1.Controller;
 
 import jakarta.annotation.Resource;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
-import top.yclu.week1.service.SmsService;
+import top.yclu.boot.week1.service.SmsService;
 
 @RestController
 public class SmsController {

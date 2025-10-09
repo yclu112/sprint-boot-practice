@@ -69,7 +69,7 @@
                 <artifactId>spring-boot-maven-plugin</artifactId>
                 <configuration>
                     <!-- 指定主类 -->
-                    <mainClass>top.yclu.week1.QuickstartApplication</mainClass>
+                    <mainClass>top.yclu.boot.week1.QuickstartApplication</mainClass>
                 </configuration>
             </plugin>
         </plugins>
