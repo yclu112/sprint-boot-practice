@@ -6,4 +6,14 @@ public enum ResultStatus {
     ResultStatus(String info) {
         this.info = info;
     }
+
+    private final String info;
+
+    ResultStatus(String info) {
+        this.info = info;
+    }
+
+    public String getInfo() {
+        return info;
+    }
 }

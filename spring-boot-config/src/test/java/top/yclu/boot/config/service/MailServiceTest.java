@@ -15,6 +15,8 @@ import top.yclu.boot.config.model.Mail;
 
 import java.io.File;
 
+import top.yclu.boot.config.model.Mail;
+
 import static org.junit.jupiter.api.Assertions.*;
 @SpringBootTest
 @Slf4j
@@ -27,6 +29,7 @@ class MailServiceTest {
         mail.setTo("1527095504@qq.com");
         mail.setSubject("测试邮件");
         mail.setContent("简单邮件内容");
+        mail.setContent("测试邮件内容");
         mailService.sendSimpleMail(mail);
     }
     @Test
@@ -97,4 +100,11 @@ class MailServiceTest {
         );
         mailService.sendAttachmentsMail(mail, files);
     }
+
+        mail.setTo("1527095504@qq.com");
+        mail.setSubject("测试邮件");
+        mail.setContent("<html><body><h1 color:blue>测试文本内容</h1></body></html>");
+        mailService.sendHTMLMail(mail);
+    }
+
 }

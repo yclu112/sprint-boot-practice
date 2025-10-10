@@ -33,5 +33,17 @@ public class ExpressController {
     @PostMapping("/express/update")
     public String updateExpress(@RequestParam String orderNo, @RequestParam ExpressStatus status) {
         return "快递单号 " + orderNo + " 状态已更新为: " + status.getLabel();
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+import top.yclu.boot.config.enums.ExpressStatus;
+
+@RestController
+@RequestMapping("/express")
+public class ExpressController {
+    @GetMapping("/{status}")
+    public String checkExpressStatus(@PathVariable ExpressStatus status) {
+        return status.getLabel();
     }
 }

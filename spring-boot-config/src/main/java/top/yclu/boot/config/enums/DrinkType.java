@@ -10,6 +10,14 @@ public enum DrinkType {
     }
     public String getLabel() {
         return label;
+    private final String description;
+    private final float price;
+    DrinkType(String description, float price) {
+        this.description = description;
+        this.price = price;
+    }
+    public String getDescription() {
+        return description;
     }
     public float getPrice() {
         return price;

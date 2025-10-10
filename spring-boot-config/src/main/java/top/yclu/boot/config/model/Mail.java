@@ -13,4 +13,19 @@ public class Mail {
     private String subject;
     @NotBlank
     private String content;
+import lombok.Data;
+import org.jetbrains.annotations.NotNull;
+
+@Data
+public class Mail {
+    @Email
+    private String from;
+    @Email
+    private String to;
+
+    private String subject;
+
+    private String content;
+
+
 }

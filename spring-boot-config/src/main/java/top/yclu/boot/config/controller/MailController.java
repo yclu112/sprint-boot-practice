@@ -8,6 +8,11 @@ import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.multipart.MultipartFile;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
 import top.yclu.boot.config.common.ApiResponse;
 import top.yclu.boot.config.enums.ResultStatus;
 import top.yclu.boot.config.model.Mail;
@@ -18,6 +23,10 @@ import top.yclu.boot.config.service.MailService;
 public class MailController {
     @Resource
     private MailService mailService;
+
+    @Resource
+    private MailService mailService;
+
     @PostMapping("/simple")
     public ResponseEntity<ApiResponse<ResultStatus>> sendSimpleMail(@Valid @RequestBody Mail mail) {
         ResultStatus rs = mailService.sendSimpleMail(mail);
@@ -57,4 +66,7 @@ public class MailController {
 
 
 
+        return rs == ResultStatus.SUCCESS ? ResponseEntity.ok(ApiResponse.success("发送成功", rs)) : ResponseEntity.badRequest().body(ApiResponse.error("发送失败"));
+
+    }
 }
